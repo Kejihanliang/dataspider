@@ -1,0 +1,12 @@
+{
+  "name": "dataspider",
+  "version": "1.0.0",
+  "description": "Web Scraper Toolkit",
+  "main": "src/index.js",
+  "bin": {
+    "dataspider": "./bin/cli.js"
+  },
+  "keywords": ["scraper", "web", "crawl", "data"],
+  "author": "科技含量",
+  "license": "MIT"
+}
